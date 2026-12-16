@@ -59,7 +59,7 @@ per plugin instance, plus the persisted footer-mode config).
 
 ## Attribution and license
 
-MIT © Xiangzhe. This is a port; original works:
+Licensed under [AGPL-3.0-only](LICENSE). Code contributed before 3dbfe02 was released under the MIT License (see [LICENSE-MIT](LICENSE-MIT)); those notices are retained. © Xiangzhe. This is a port; original works:
 
 - pi-cache-optimizer — MIT © freescheme — https://www.npmjs.com/package/pi-cache-optimizer
 - pi-cache-graph — MIT © Arnav Gupta — https://github.com/championswimmer/pi-cache-graph

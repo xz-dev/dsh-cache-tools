@@ -14,7 +14,7 @@
     "cordis.patch.yml",
     "README.md",
     "BEHAVIOR.md",
-    "LICENSE"
+    "LICENSE", "LICENSE-MIT"
   ],
   "dsh": {
     "bundle": {
@@ -34,7 +34,7 @@
     "tokens"
   ],
   "author": "Xiangzhe",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xz-dev/dsh-cache-tools.git"
